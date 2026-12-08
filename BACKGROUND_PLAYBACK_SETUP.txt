@@ -1,0 +1,32 @@
+EMU PLAYER - BACKGROUND PLAYBACK UPDATE
+
+Included:
+- just_audio_background dependency and initialization
+- Android foreground media playback service + media button receiver
+- Track metadata in Android media notification / lock screen
+- A real playlist queue so system Next / Previous controls can change tracks
+- Queue index synchronization with the in-app player
+- Supabase-compatible auth helper/provider cleanup (removes old Firebase Auth imports)
+- Existing Supabase login callback deep link retained
+
+INSTALL:
+1. Back up your existing project first.
+2. Replace your project's lib folder with the lib folder in this ZIP.
+3. Merge the supplied pubspec.yaml dependency change into your existing pubspec.yaml
+   (or replace it only if you have not added other dependencies/assets yourself).
+4. Replace android/app/src/main/AndroidManifest.xml with the supplied manifest.
+5. In the project terminal run:
+      flutter clean
+      flutter pub get
+      flutter run --dart-define=SUPABASE_URL=YOUR_SUPABASE_URL --dart-define=SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+
+NOTES:
+- Keep your real Supabase URL and anon/publishable key in your VS Code launch configuration.
+- The Android activity is configured as AudioServiceActivity as required by just_audio_background.
+  If your existing MainActivity.kt contains custom native code, merge that code into a custom
+  AudioServiceActivity subclass instead of discarding it.
+- Google OAuth redirect remains com.emuplayer.app://login-callback/.
+- This ZIP contains the supplied lib source plus pubspec and Android manifest, not the complete
+  Android/Gradle project. A Flutter build could not be run here because the Flutter SDK is not
+  installed in this environment. Run the commands above and share any exact build error if one
+  appears.

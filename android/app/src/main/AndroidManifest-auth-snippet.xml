@@ -1,0 +1,14 @@
+<!-- Merge these intent-filters into the existing MainActivity activity in
+     android/app/src/main/AndroidManifest.xml. Do not replace the whole manifest. -->
+<intent-filter android:label="emu_player_auth">
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    <data android:scheme="com.emuplayer.app" android:host="login-callback" />
+</intent-filter>
+<intent-filter android:label="emu_player_reset">
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    <data android:scheme="com.emuplayer.app" android:host="reset-password" />
+</intent-filter>

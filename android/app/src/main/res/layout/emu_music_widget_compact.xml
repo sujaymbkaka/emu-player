@@ -1,0 +1,69 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/emu_widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E615182A"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="8dp">
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/emu_widget_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Emu Player"
+            android:textColor="#FFFFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/emu_widget_artist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Choose music to play"
+            android:textColor="#FFB8B8C5"
+            android:textSize="11sp" />
+    </LinearLayout>
+    <ImageButton
+        android:id="@+id/emu_widget_previous"
+        android:layout_width="32dp"
+        android:layout_height="40dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Previous"
+        android:src="@android:drawable/ic_media_previous"
+        android:tint="#FFFFFFFF" />
+    <ImageButton
+        android:id="@+id/emu_widget_play"
+        android:layout_width="38dp"
+        android:layout_height="42dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Play or pause"
+        android:src="@android:drawable/ic_media_play"
+        android:tint="#FFFFFFFF" />
+    <ImageButton
+        android:id="@+id/emu_widget_next"
+        android:layout_width="32dp"
+        android:layout_height="40dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Next"
+        android:src="@android:drawable/ic_media_next"
+        android:tint="#FFFFFFFF" />
+    <ImageView
+        android:id="@+id/emu_widget_artwork"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:visibility="gone" />
+    <ProgressBar
+        android:id="@+id/emu_widget_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:visibility="gone" />
+</LinearLayout>
